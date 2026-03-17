@@ -1,0 +1,5 @@
+CREATE TABLE invites (
+    id SERIAL PRIMARY KEY,
+    code CITEXT NOT NULL UNIQUE,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);

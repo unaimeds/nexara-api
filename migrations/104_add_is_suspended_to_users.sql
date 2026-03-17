@@ -1,0 +1,2 @@
+ALTER TABLE users
+ADD COLUMN is_suspended BOOL NOT NULL DEFAULT false

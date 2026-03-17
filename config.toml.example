@@ -1,0 +1,15 @@
+[api]
+bind_address = "127.0.0.1:3000"
+cookies_domain = "example.com"
+base_content_url = "https://example.com/public"
+
+[limits]
+max_request_bytes = 5_000_000
+
+[cors]
+allow_origin = "https://example.com"
+
+[defaults]
+default_avatar = "/avatars/default.png"
+private_avatar = "/avatars/private.png"
+private_username = "hidden user"

@@ -1,0 +1,2 @@
+ALTER TABLE invites
+ADD COLUMN is_used BOOL NOT NULL DEFAULT false

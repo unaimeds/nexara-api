@@ -1,0 +1,12 @@
+/target
+.env
+config.toml
+
+keys/*
+!keys/.gitkeep
+
+public/avatars/*
+!public/avatars/default.png
+!public/avatars/private.png
+
+.DS_store
